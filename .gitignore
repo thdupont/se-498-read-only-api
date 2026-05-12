@@ -1,0 +1,20 @@
+## .NET build artifacts
+bin/
+obj/
+*.user
+*.suo
+*.userprefs
+
+## Rider / VS
+.idea/
+.vs/
+.vscode/
+
+## OS
+.DS_Store
+Thumbs.db
+
+## Tooling
+*.log
+plans/pokemon-api.md
+.clause-session-id
